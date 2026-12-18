@@ -5,6 +5,7 @@
       "id": "cozy.pack-00",
       "version": "1.0.1",
       "title": "Essentials",
+      "default": true,
       "tag": "cozy.pack-00-v1.0.1",
       "archive": "cozy.pack-00-1.0.1.zip",
       "sha256": "170f881fa59b39d3347e2bafc19e7eb38f63ceeec883fc48e77f623b864586c7",
