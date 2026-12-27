@@ -1,4 +1,27 @@
-<!DOCTYPE html><html lang="en" data-theme="dark" data-theme-default="dark" data-accent-tinted="true" data-template="on" data-shade="grain" data-frame="full" data-panel-align="center" data-navigation="paged" data-panel-surface="single" data-column="seamless" data-accent-cycle="[&quot;#8b6cff&quot;,&quot;#fcb247&quot;,&quot;#737373&quot;,&quot;#f43f5e&quot;,&quot;#f97316&quot;,&quot;#f59e0b&quot;,&quot;#22c55e&quot;,&quot;#06b6d4&quot;,&quot;#3b82f6&quot;]" data-action-accent data-sound data-paper-dark="#030206" data-paper-light="#eee8dc" style="--display:&quot;General Sans&quot;, &quot;Segoe UI Variable&quot;, ui-sans-serif, system-ui, sans-serif;--text:&quot;General Sans&quot;, &quot;Segoe UI Variable&quot;, ui-sans-serif, system-ui, sans-serif;--mono:&quot;Geist Mono&quot;, ui-monospace, &quot;Cascadia Code&quot;, monospace;--max:1180px;--header:48px;--radius:8px;--column-border-width:0px;--duration:180ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#030206"><style>:root[data-template], :root[data-template][data-theme="dark"] {--paper:#030206;--surface:#0b0911;--ink:#ece8f5;--muted:#a39db8;--backdrop:#08060f;--accent:#8b6cff;--action-bg:var(--accent, #8b6cff);--action-fg:#0b0a10}
+<!DOCTYPE html><html lang="en" data-theme="dark" data-theme-default="dark" data-accent-tinted="true" data-template="on" data-shade="grain" data-frame="full" data-panel-align="center" data-navigation="paged" data-panel-surface="single" data-column="seamless" data-accent-cycle="[&quot;#8b6cff&quot;,&quot;#fcb247&quot;,&quot;#737373&quot;,&quot;#f43f5e&quot;,&quot;#f97316&quot;,&quot;#f59e0b&quot;,&quot;#22c55e&quot;,&quot;#06b6d4&quot;,&quot;#3b82f6&quot;]" data-action-accent data-sound data-paper-dark="#030206" data-paper-light="#eee8dc" style="--display:&quot;General Sans&quot;, &quot;Segoe UI Variable&quot;, ui-sans-serif, system-ui, sans-serif;--text:&quot;General Sans&quot;, &quot;Segoe UI Variable&quot;, ui-sans-serif, system-ui, sans-serif;--mono:&quot;Geist Mono&quot;, ui-monospace, &quot;Cascadia Code&quot;, monospace;--max:1180px;--header:48px;--radius:8px;--column-border-width:0px;--duration:180ms"><head><meta charset="utf-8">
+  <script>
+    (() => {
+      const key = 'cozy-styles.language';
+      const robot = /bot|spider|crawl|slurp|bingpreview|facebookexternalhit|lighthouse|preview|scraper/i.test(navigator.userAgent);
+      if (location.protocol !== 'file:' && !robot && document.documentElement.lang === 'en') {
+        try {
+          const saved = localStorage.getItem(key);
+          const preferred = navigator.languages.find(tag => /^(en|es)(-|$)/i.test(tag));
+          if ((saved ?? preferred?.slice(0, 2).toLowerCase()) === 'es') {
+            location.replace('/cozy-styles/es/' + location.search + location.hash);
+          }
+        } catch { /* Keep both links usable without storage. */ }
+      }
+      document.addEventListener('click', event => {
+        const link = event.target.closest('.site-language a');
+        if (!link) return;
+        link.search = location.search;
+        link.hash = location.hash;
+        try { localStorage.setItem(key, link.hreflang); } catch { /* Follow the link. */ }
+      });
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#030206"><style>:root[data-template], :root[data-template][data-theme="dark"] {--paper:#030206;--surface:#0b0911;--ink:#ece8f5;--muted:#a39db8;--backdrop:#08060f;--accent:#8b6cff;--action-bg:var(--accent, #8b6cff);--action-fg:#0b0a10}
 :root[data-template][data-theme="light"] {--paper:#eee8dc;--surface:#e7e1d4;--ink:#2a2a2a;--muted:#6a6a6a;--accent:#8b6cff;--action-bg:var(--accent, #8b6cff);--action-fg:#0b0a10}</style><script>
       try {
         var cycle = JSON.parse(document.documentElement.getAttribute("data-accent-cycle") || "[]");
@@ -38,19 +61,38 @@
           }, 2500);
         }
       } catch (error) {}
-    </script><meta name="description" content="Free style packs for Cozy Studio. Browse every style here, then install the packs from inside the app.">
+    </script><title>Cozy Styles — looks for Cozy Studio</title>
+  <meta name="description" content="Free style packs for Cozy Studio. Browse every style here, then install the packs from inside the app.">
+  <link rel="canonical" href="https://gvastethecreator.github.io/cozy-styles/">
+  <link rel="alternate" hreflang="en" href="https://gvastethecreator.github.io/cozy-styles/">
+  <link rel="alternate" hreflang="es" href="https://gvastethecreator.github.io/cozy-styles/es/">
+  <link rel="alternate" hreflang="x-default" href="https://gvastethecreator.github.io/cozy-styles/">
+  <meta property="og:title" content="Cozy Styles — looks for Cozy Studio">
+  <meta property="og:description" content="Free style packs for Cozy Studio. Browse every style here, then install the packs from inside the app.">
+  <meta property="og:image" content="https://gvastethecreator.github.io/cozy-styles/assets/og.jpg">
+  <meta property="og:image:alt" content="Cozy Styles. A fan of six sample cards shows a tower, lemons, mushrooms, a glider, koi and a seashell.">
+  <meta property="og:url" content="https://gvastethecreator.github.io/cozy-styles/">
+  <meta property="og:type" content="website">
   <meta property="og:site_name" content="Cozy Styles">
   <meta property="og:locale" content="en_US">
-  <meta property="og:image" content="https://gvastethecreator.github.io/cozy-styles/assets/og.jpg">
+  <meta property="og:locale:alternate" content="es_AR">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:alt" content="Cozy Styles. A fan of six sample cards shows a tower, lemons, mushrooms, a glider, koi and a seashell.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Cozy Styles">
+  <meta name="twitter:title" content="Cozy Styles — looks for Cozy Studio">
   <meta name="twitter:description" content="Free style packs for Cozy Studio. Browse every style here, then install the packs from inside the app.">
   <meta name="twitter:image" content="https://gvastethecreator.github.io/cozy-styles/assets/og.jpg">
-  <meta name="twitter:image:alt" content="Cozy Styles. A fan of six sample cards shows a tower, lemons, mushrooms, a glider, koi and a seashell."><title>Cozy Styles — looks for Cozy Studio</title><link rel="canonical" href="https://gvastethecreator.github.io/cozy-styles/"><meta property="og:url" content="https://gvastethecreator.github.io/cozy-styles/"><meta property="og:title" content="Cozy Styles"><meta property="og:description" content="Free style packs for Cozy Studio. Browse every style here, then install the packs from inside the app."><meta property="og:type" content="website"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&amp;display=swap"><link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&amp;display=swap"><link rel="stylesheet" href="/cozy-styles/_astro/index.De3OcsNs.css"></head><body><div class="veil" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a><script type="application/json" id="kit-ui">{"from":"From","copy":"Copy","copied":"Copied","copyCommand":"Copy command","copySource":"Copy source","copyFailed":"Select the command","previous":"Previous","next":"Next","previousImage":"Previous image","nextImage":"Next image","previousSlide":"Previous slide","nextSlide":"Next slide","closeViewer":"Close viewer","otherStills":"Other stills","skipToContent":"Skip to content","backToTop":"Back to top","primaryNavigation":"Primary navigation","menu":"Menu","openMenu":"Open menu","closeMenu":"Close menu","changeAccent":"Change accent colour","pauseAnimations":"Pause animations","playAnimations":"Play animations","useLightTheme":"Use light theme","useDarkTheme":"Use dark theme","madeBy":"made by","supportProject":"support this project","features":"Features","howItWorks":"How it works","limits":"Limits","closing":"Closing","source":"Source","stack":"Stack","notFound":"Not found","openHome":"Open the home page","carousel":"carousel","slide":"slide","of":"of","slides":"Slides","goToSlide":"Go to slide {n}","screensOf":"{name} screens","imageViewer":"Image viewer","openSection":"Open {title}","section":"section","backToSections":"Back to all sections","github":{"stars":"Stars","releases":"Releases","sponsors":"Sponsors","featuredSponsors":"Featured sponsors","noSponsors":"No public sponsors yet.","becomeSponsor":"Become a sponsor","activity":"Repository activity","commit":"commit","commits":"commits","days":"days","weeks":"weeks","months":"months","issues":"issues","lastCommit":"last commit","recentCommits":"Recent commits","contributors":"Contributors","changelog":"Changelog","activityAria":"{total} commits across {count} active {unit}","preRelease":"Pre-release","latest":"Latest","asset":"asset","assets":"assets","latestRelease":"Latest release","openRelease":"Open release","noReleases":"No tagged releases","openReleases":"Open releases","noCommits":"No commits returned.","openCommit":"Open commit","rateLimited":"GitHub rate-limited this browser.","missing":"GitHub did not find that public repository.","noData":"GitHub did not return repository data.","private":"Private repository data is not rendered by Gvaste Pages.","noRepository":"This section has no repository.","unreachable":"The browser could not reach the GitHub API.","topics":"Topics","builtWith":"Built with"},"profile":{"openOnGitHub":"Open {login} on GitHub","profileFacts":"Public profile facts","followers":"Followers","following":"Following","yearsOnGitHub":"Years on GitHub","company":"Company","website":"Website","location":"Location","joined":"Joined","linksSupport":"Links & support","dataScope":"Data scope","source":"Source","generated":"Generated","repositories":"Repositories","languages":"Languages","bytes":"bytes","other":"Other","noLanguageBytes":"Language bytes unavailable.","contributionCalendar":"Contribution calendar","repositoryUpdatesOnly":"Repository updates only","activityYear":"Activity year","activity":"Activity","intensityLegend":"Activity intensity legend","less":"Less","more":"More","updateCellsNote":"Cells are repository update dates. Contribution totals are unavailable from this source.","scrollableCalendar":"Scrollable activity calendar","mon":"Mon","wed":"Wed","fri":"Fri","recentWindow":"Recent window","publicEvents":"Public events","noRecentEvents":"No recent public events.","scope":"Scope","metrics":"Metrics","byStars":"By stars and recent update","allOnGitHub":"All on GitHub","starsUnit":"stars","forksUnit":"forks","characterFolio":"Character folio","joinedSince":"Joined","publicReposLower":"public repositories","identity":"Identity","publicProfileFields":"Public profile fields","publicLinks":"Public links and support","serviceRecord":"Service record","rolesWindow":"Roles in the contribution window","publicRepoMetrics":"Public repository metrics","rolesNote":"Contribution roles are not publicly verifiable from this source; the public repository record is shown instead.","contributionTrail":"Contribution trail","repositoryUpdates":"Repository updates","folioNote":"{total} {noun} across {weeks} weeks. {active} weeks active.","weeklyTrail":"Weekly {noun} across the coverage window","weeksActive":"Weeks active","weeklyAverage":"Weekly average","codeMix":"Code mix","languageBytes":"Language bytes","publicBytes":"Public bytes","noLanguageBytesFolio":"Language bytes are not publicly verifiable from this source.","publicRepositories":"Public repositories","updated":"Updated","period":"Period","selectYear":"Select activity year","verifiedCalendar":"Verified GitHub contribution calendar.","updateDatesMethod":"Public repository update dates; GitHub contribution totals are not available from this source.","rhythm":"Rhythm","activityOverTime":"Activity over time","activeDays":"Active days","chartTitle":"Daily {noun} in {year}","tableSummary":"Read {year} as a monthly table","month":"Month","search":"Search","searchPlaceholder":"Name, topic, description","language":"Language","allLanguages":"All languages","order":"Order","sortUpdated":"Updated","stars":"Stars","name":"Name","collaboration":"Collaboration","recentCounts":"Recent counts","heatmap":"Heatmap","dailyCounts":"Daily counts","calendarSummary":"Calendar summary","bestDay":"Best day","longestStreak":"Longest streak","utcDays":"UTC days","noContributionTotals":"No contribution totals here. Cells are public repository update dates only.","last365":"Last 365 days","calendar":"Calendar","dailyAria":"Daily {noun}","keyboardHint":"Arrow up/down: day · left/right: week · Home/End: coverage bounds","selectedDay":"Selected day","weekday":"Weekday","week":"Week","orbit":"Orbit","yearTerrain":"Year terrain","signal":"Signal","projection":"Projection","projectionValue":"date × intensity · SVG survey","terrainControls":"Terrain controls","year":"Year","orbitNote":"SVG · semantic fallback. Height uses log scale so one peak does not flatten the year.","field":"Field","utcSurvey":"UTC dates · SVG survey","terrainTitle":"{year} contribution terrain survey","visibleTotal":"Visible total","activeDates":"Active dates","peak":"Peak","verifiedSignal":"Verified calendar signal.","notContributionClaim":"Public repository update dates; not a contribution claim.","projects":"Projects","projectsSnapshot":"Listed public repositories from the reviewed snapshot.","projectsUpdates":"Public repository list. Day log counts repository updates, not contributions.","list":"List","methodology":"Methodology","sourceSample":"Sample data · local static JSON","sourceOwner":"Owner aggregate · identifiers excluded","sourcePublic":"Public GitHub profile data","languageScope":"selected public repositories","nounContributions":"contributions","nounUpdates":"repository updates","noDescription":"No description.","owner":"Owner","contributor":"Contributor","repoCoverage":"{measured} of {total} repos","publicActivity":"Public activity","calendarLabel":"{total} {noun} in {year}","contributions":"Contributions","calendarDetail":"{year} calendar","verifiedDates":"Verified dates","avgPerDay":"Avg / active day","calendarTotal":"Calendar total","highestDaily":"Highest daily count","measuredDetail":"{coverage} measured","repositoryStars":"Repository stars","recentCommits":"Recent commits","publicFeed":"Public feed","repositoryForks":"Repository forks","commits":"Commits","pullRequests":"Pull requests","reviews":"Reviews","issues":"Issues","contributionWindow":"Contribution window","forks":"Forks","pushes":"Pushes","prEvents":"PR events","reviewEvents":"Review events","issueEvents":"Issue events","releases":"Releases","streak":"{days} day best streak","noDatedActivity":"No dated repository activity","totalContributions":"Total contributions","coverage":"Coverage","privacy":"Privacy","publicDataOnly":"Public data only","ownedVisible":"Owned and visible","measuredRepos":"Measured repositories","listed":"Listed","measured":"Measured","pushEvents":"Push events","pullRequestEvents":"Pull request events","created":"Created","deleted":"Deleted","forked":"Forked","reviewedPullRequest":"Reviewed pull request","pushedTo":"Pushed to","publishedRelease":"Published release","starred":"Starred","issueAction":"{action} issue","issueActivity":"Issue activity","pullRequestAction":"{action} pull request","pullRequestActivity":"Pull request activity","publicActivityIn":"Public activity in","today":"today","dateUnknown":"date unknown","unknown":"Unknown","noActivityThesis":"No {noun} were recorded in this period.","peakThesis":"{month} holds the highest visible {noun} count in this period."},"hero":{"showCard":"Show {name}"},"screens":{"openFull":"Open the full-size image","more":"More screens"},"demo":{"title":"Demo","layout":"Workbench layout","samples":"Samples","split":"Split","preview":"Preview","source":"Source","prompt":"Prompt","compare":"Compare","playground":"Playground","previewOf":"Preview of {label}","livePreviewOf":"Live preview of {label}","originalPreviewOf":"Original preview of {label}","sourceFor":"Source for {label}","promptFor":"Prompt for {label}","original":"Original","live":"Live","controls":"Playground controls","device":"Device","previewWidth":"Preview width","mobile":"Mobile","tablet":"Tablet","desktop":"Desktop","scale":"Scale","reset":"Reset","compareLive":"Compare original and live","copyPrompt":"Copy prompt"},"docs":{"title":"Documentation","close":"Close documentation","open":"Open"},"commands":{"caption":"Commands and shortcuts","input":"Input","action":"Action","filter":"Filter commands"},"matrix":{"caption":"Status matrix","name":"Name","status":"Status","note":"Note"},"faq":{"label":"FAQ"},"skill":{"trigger":"Trigger","hosts":"Agent hosts","uses":"When to use it","worksWith":"Works with","agent":"agent","log":"What the agent does","you":"you","openPicture":"Open the picture","saved":"Saved"},"preview":{"title":"Preview","carouselLabel":"{name} preview","project":"Project"},"playground":{"title":"Playground","scenarios":"Scenarios"},"terminal":{"title":"Terminal","alternatives":"Command alternatives","output":"Command output","command":"Command {n}"},"code":{"title":"Code","alternatives":"Code alternatives","example":"Example {n}"},"comparison":{"title":"Comparison","before":"Before","after":"After","compare":"Compare {left} and {right}","evidence":"Evidence:"},"setup":{"title":"Setup","copyConfig":"Copy config","commands":"Setup commands","copyAll":"Copy all commands","verify":"Verify"}}</script><header class="site-head">
+  <meta name="twitter:image:alt" content="Cozy Styles. A fan of six sample cards shows a tower, lemons, mushrooms, a glider, koi and a seashell.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&amp;display=swap"><link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&amp;display=swap"><link rel="stylesheet" href="/cozy-styles/_astro/index.De3OcsNs.css"><style>
+    .site-language { display: inline-flex; align-items: center; flex: none; gap: 0; color: inherit; font: 500 11px/1 system-ui, sans-serif; letter-spacing: .04em; }
+    .site-language a[hreflang] { display: grid; place-items: center; min-width: 30px; min-height: 36px; padding: 0; color: inherit; font: inherit; opacity: .68; text-decoration: none; }
+    .site-language a[aria-current], .site-language a:hover, .site-language a:focus-visible { opacity: 1; }
+    .site-language a:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+    .site-tools { flex-shrink: 0; }
+    @media (max-width: 580px) { .site-header .site-tools { gap: 2px; } .site-language a[hreflang] { min-width: 26px; } }
+  </style>
+</head><body><div class="veil" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a><script type="application/json" id="kit-ui">{"from":"From","copy":"Copy","copied":"Copied","copyCommand":"Copy command","copySource":"Copy source","copyFailed":"Select the command","previous":"Previous","next":"Next","previousImage":"Previous image","nextImage":"Next image","previousSlide":"Previous slide","nextSlide":"Next slide","closeViewer":"Close viewer","otherStills":"Other stills","skipToContent":"Skip to content","backToTop":"Back to top","primaryNavigation":"Primary navigation","menu":"Menu","openMenu":"Open menu","closeMenu":"Close menu","changeAccent":"Change accent colour","pauseAnimations":"Pause animations","playAnimations":"Play animations","useLightTheme":"Use light theme","useDarkTheme":"Use dark theme","madeBy":"made by","supportProject":"support this project","features":"Features","howItWorks":"How it works","limits":"Limits","closing":"Closing","source":"Source","stack":"Stack","notFound":"Not found","openHome":"Open the home page","carousel":"carousel","slide":"slide","of":"of","slides":"Slides","goToSlide":"Go to slide {n}","screensOf":"{name} screens","imageViewer":"Image viewer","openSection":"Open {title}","section":"section","backToSections":"Back to all sections","github":{"stars":"Stars","releases":"Releases","sponsors":"Sponsors","featuredSponsors":"Featured sponsors","noSponsors":"No public sponsors yet.","becomeSponsor":"Become a sponsor","activity":"Repository activity","commit":"commit","commits":"commits","days":"days","weeks":"weeks","months":"months","issues":"issues","lastCommit":"last commit","recentCommits":"Recent commits","contributors":"Contributors","changelog":"Changelog","activityAria":"{total} commits across {count} active {unit}","preRelease":"Pre-release","latest":"Latest","asset":"asset","assets":"assets","latestRelease":"Latest release","openRelease":"Open release","noReleases":"No tagged releases","openReleases":"Open releases","noCommits":"No commits returned.","openCommit":"Open commit","rateLimited":"GitHub rate-limited this browser.","missing":"GitHub did not find that public repository.","noData":"GitHub did not return repository data.","private":"Private repository data is not rendered by Gvaste Pages.","noRepository":"This section has no repository.","unreachable":"The browser could not reach the GitHub API.","topics":"Topics","builtWith":"Built with"},"profile":{"openOnGitHub":"Open {login} on GitHub","profileFacts":"Public profile facts","followers":"Followers","following":"Following","yearsOnGitHub":"Years on GitHub","company":"Company","website":"Website","location":"Location","joined":"Joined","linksSupport":"Links & support","dataScope":"Data scope","source":"Source","generated":"Generated","repositories":"Repositories","languages":"Languages","bytes":"bytes","other":"Other","noLanguageBytes":"Language bytes unavailable.","contributionCalendar":"Contribution calendar","repositoryUpdatesOnly":"Repository updates only","activityYear":"Activity year","activity":"Activity","intensityLegend":"Activity intensity legend","less":"Less","more":"More","updateCellsNote":"Cells are repository update dates. Contribution totals are unavailable from this source.","scrollableCalendar":"Scrollable activity calendar","mon":"Mon","wed":"Wed","fri":"Fri","recentWindow":"Recent window","publicEvents":"Public events","noRecentEvents":"No recent public events.","scope":"Scope","metrics":"Metrics","byStars":"By stars and recent update","allOnGitHub":"All on GitHub","starsUnit":"stars","forksUnit":"forks","characterFolio":"Character folio","joinedSince":"Joined","publicReposLower":"public repositories","identity":"Identity","publicProfileFields":"Public profile fields","publicLinks":"Public links and support","serviceRecord":"Service record","rolesWindow":"Roles in the contribution window","publicRepoMetrics":"Public repository metrics","rolesNote":"Contribution roles are not publicly verifiable from this source; the public repository record is shown instead.","contributionTrail":"Contribution trail","repositoryUpdates":"Repository updates","folioNote":"{total} {noun} across {weeks} weeks. {active} weeks active.","weeklyTrail":"Weekly {noun} across the coverage window","weeksActive":"Weeks active","weeklyAverage":"Weekly average","codeMix":"Code mix","languageBytes":"Language bytes","publicBytes":"Public bytes","noLanguageBytesFolio":"Language bytes are not publicly verifiable from this source.","publicRepositories":"Public repositories","updated":"Updated","period":"Period","selectYear":"Select activity year","verifiedCalendar":"Verified GitHub contribution calendar.","updateDatesMethod":"Public repository update dates; GitHub contribution totals are not available from this source.","rhythm":"Rhythm","activityOverTime":"Activity over time","activeDays":"Active days","chartTitle":"Daily {noun} in {year}","tableSummary":"Read {year} as a monthly table","month":"Month","search":"Search","searchPlaceholder":"Name, topic, description","language":"Language","allLanguages":"All languages","order":"Order","sortUpdated":"Updated","stars":"Stars","name":"Name","collaboration":"Collaboration","recentCounts":"Recent counts","heatmap":"Heatmap","dailyCounts":"Daily counts","calendarSummary":"Calendar summary","bestDay":"Best day","longestStreak":"Longest streak","utcDays":"UTC days","noContributionTotals":"No contribution totals here. Cells are public repository update dates only.","last365":"Last 365 days","calendar":"Calendar","dailyAria":"Daily {noun}","keyboardHint":"Arrow up/down: day · left/right: week · Home/End: coverage bounds","selectedDay":"Selected day","weekday":"Weekday","week":"Week","orbit":"Orbit","yearTerrain":"Year terrain","signal":"Signal","projection":"Projection","projectionValue":"date × intensity · SVG survey","terrainControls":"Terrain controls","year":"Year","orbitNote":"SVG · semantic fallback. Height uses log scale so one peak does not flatten the year.","field":"Field","utcSurvey":"UTC dates · SVG survey","terrainTitle":"{year} contribution terrain survey","visibleTotal":"Visible total","activeDates":"Active dates","peak":"Peak","verifiedSignal":"Verified calendar signal.","notContributionClaim":"Public repository update dates; not a contribution claim.","projects":"Projects","projectsSnapshot":"Listed public repositories from the reviewed snapshot.","projectsUpdates":"Public repository list. Day log counts repository updates, not contributions.","list":"List","methodology":"Methodology","sourceSample":"Sample data · local static JSON","sourceOwner":"Owner aggregate · identifiers excluded","sourcePublic":"Public GitHub profile data","languageScope":"selected public repositories","nounContributions":"contributions","nounUpdates":"repository updates","noDescription":"No description.","owner":"Owner","contributor":"Contributor","repoCoverage":"{measured} of {total} repos","publicActivity":"Public activity","calendarLabel":"{total} {noun} in {year}","contributions":"Contributions","calendarDetail":"{year} calendar","verifiedDates":"Verified dates","avgPerDay":"Avg / active day","calendarTotal":"Calendar total","highestDaily":"Highest daily count","measuredDetail":"{coverage} measured","repositoryStars":"Repository stars","recentCommits":"Recent commits","publicFeed":"Public feed","repositoryForks":"Repository forks","commits":"Commits","pullRequests":"Pull requests","reviews":"Reviews","issues":"Issues","contributionWindow":"Contribution window","forks":"Forks","pushes":"Pushes","prEvents":"PR events","reviewEvents":"Review events","issueEvents":"Issue events","releases":"Releases","streak":"{days} day best streak","noDatedActivity":"No dated repository activity","totalContributions":"Total contributions","coverage":"Coverage","privacy":"Privacy","publicDataOnly":"Public data only","ownedVisible":"Owned and visible","measuredRepos":"Measured repositories","listed":"Listed","measured":"Measured","pushEvents":"Push events","pullRequestEvents":"Pull request events","created":"Created","deleted":"Deleted","forked":"Forked","reviewedPullRequest":"Reviewed pull request","pushedTo":"Pushed to","publishedRelease":"Published release","starred":"Starred","issueAction":"{action} issue","issueActivity":"Issue activity","pullRequestAction":"{action} pull request","pullRequestActivity":"Pull request activity","publicActivityIn":"Public activity in","today":"today","dateUnknown":"date unknown","unknown":"Unknown","noActivityThesis":"No {noun} were recorded in this period.","peakThesis":"{month} holds the highest visible {noun} count in this period."},"hero":{"showCard":"Show {name}"},"screens":{"openFull":"Open the full-size image","more":"More screens"},"demo":{"title":"Demo","layout":"Workbench layout","samples":"Samples","split":"Split","preview":"Preview","source":"Source","prompt":"Prompt","compare":"Compare","playground":"Playground","previewOf":"Preview of {label}","livePreviewOf":"Live preview of {label}","originalPreviewOf":"Original preview of {label}","sourceFor":"Source for {label}","promptFor":"Prompt for {label}","original":"Original","live":"Live","controls":"Playground controls","device":"Device","previewWidth":"Preview width","mobile":"Mobile","tablet":"Tablet","desktop":"Desktop","scale":"Scale","reset":"Reset","compareLive":"Compare original and live","copyPrompt":"Copy prompt"},"docs":{"title":"Documentation","close":"Close documentation","open":"Open"},"commands":{"caption":"Commands and shortcuts","input":"Input","action":"Action","filter":"Filter commands"},"matrix":{"caption":"Status matrix","name":"Name","status":"Status","note":"Note"},"faq":{"label":"FAQ"},"skill":{"trigger":"Trigger","hosts":"Agent hosts","uses":"When to use it","worksWith":"Works with","agent":"agent","log":"What the agent does","you":"you","openPicture":"Open the picture","saved":"Saved"},"preview":{"title":"Preview","carouselLabel":"{name} preview","project":"Project"},"playground":{"title":"Playground","scenarios":"Scenarios"},"terminal":{"title":"Terminal","alternatives":"Command alternatives","output":"Command output","command":"Command {n}"},"code":{"title":"Code","alternatives":"Code alternatives","example":"Example {n}"},"comparison":{"title":"Comparison","before":"Before","after":"After","compare":"Compare {left} and {right}","evidence":"Evidence:"},"setup":{"title":"Setup","copyConfig":"Copy config","commands":"Setup commands","copyAll":"Copy all commands","verify":"Verify"}}</script><header class="site-head">
   <div class="site-header">
     <div class="site-leading">
       
@@ -133,7 +175,7 @@
         
       </nav>
     </div>
-    <div class="site-tools">
+    <div class="site-tools"><span role="navigation" class="site-language" aria-label="Language"><a href="/cozy-styles/" lang="en" hreflang="en" aria-current="page">EN</a><a href="/cozy-styles/es/" lang="es" hreflang="es">ES</a></span>
       
       <button type="button" class="icon-btn nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <span class="nav-toggle__icon nav-toggle__open" aria-hidden="true">
@@ -260,7 +302,7 @@
     </div>
     
   </div>
-  
+
   <div class="hero-stage">
     
     
@@ -325,7 +367,7 @@
     
     
   </div>
-  
+
 </section>
 <section class="stack-panel showcase showcase--marquee" id="showcase" aria-labelledby="showcase-title">
   <header class="section-head showcase__head" data-mascot-spot="bottom-end" data-mascot-size="180" data-mascot-mood="focused" data-mascot-pose="draw" data-mascot-look="[data-marquee]">
@@ -616,7 +658,7 @@
     
   </header>
 
-  
+
   <div class="about-capabilities about-capabilities--visual-cards" data-count="3" data-mascot-spot="top-end" data-mascot-size="156" data-mascot-mood="wink" data-mascot-pose="wave">
     
     <article class="about-capability surface" data-card>
@@ -677,11 +719,11 @@
     </article>
     
   </div>
-  
+
+
 
   
-  
-  
+
   
 </section>
 <section class="stack-panel setup setup--steps" id="setup" aria-labelledby="setup-title">
@@ -696,9 +738,9 @@
     
   </header>
 
-  
 
-  
+
+
   <ol class="setup__items" data-count="3">
     
     <li class="setup__item surface">
@@ -732,18 +774,18 @@
     </li>
     
   </ol>
-  
 
-  
 
-  
 
-  
 
-  
+
+
+
+
+
 </section>
 <section class="stack-panel faq" id="faq" aria-labelledby="faq-title">
-  
+
   <header class="section-head">
     
     <p class="kicker">Good to know</p>
@@ -751,7 +793,7 @@
     <h2 id="faq-title" data-mascot-spot="end" data-mascot-size="120" data-mascot-mood="happy" data-mascot-pose="wave">Questions about packs.</h2>
     
   </header>
-  
+
   <div class="faq-list" data-faq data-faq-exclusive="true">
     
     <details
@@ -880,13 +922,13 @@
     </details>
     
   </div>
-  
+
   
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do packs cost anything?","acceptedAnswer":{"@type":"Answer","text":"No. The packs and Cozy Studio are free. Making images still goes through your own provider account and its limits."}},{"@type":"Question","name":"What are full-quality cards?","acceptedAnswer":{"@type":"Answer","text":"Each pack installs with small thumbnails. Tick Full-quality cards when you install a pack to also get its large sample images."}},{"@type":"Question","name":"How do updates work?","acceptedAnswer":{"@type":"Answer","text":"When a pack gets a new version, Studio offers the update in Settings → Styles & workflows. It checks every download before it replaces the installed pack, and keeps the full cards you already have."}},{"@type":"Question","name":"Why do some Essentials styles disappear?","acceptedAnswer":{"@type":"Answer","text":"Essentials copies its styles from the full packs. When you install a full pack, Studio hides the matching copies so a style never shows twice."}},{"@type":"Question","name":"Can I ask for a style or report a problem?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open an issue in the Cozy Studio repository on GitHub."}}]}</script>
-  
+
 </section>
 <section class="stack-panel closing closing--finale" aria-label="Closing">
-  
+
   <div class="closing__wall" aria-hidden="true">
     <div class="closing__tilt">
       <div class="closing__plane" data-closing-wall>
@@ -942,7 +984,7 @@
       </div>
     </div>
   </div>
-  
+
   <div class="closing__inner">
     
     <p class="closing__text" data-mascot-spot="top-end" data-mascot-size="180" data-mascot-mood="laugh" data-mascot-pose="cheer">Pick a <span class="hero-accent">look.</span></p>
@@ -967,14 +1009,14 @@
       made by<em class="made-by__name">gvastethecreator</em>
     </span>
   </a>
-  
+
   <a class="footer-sponsor" href="https://github.com/sponsors/gvastethecreator">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572"/>
     </svg>
     support this project
   </a>
-  
+
 </footer>
 
 </section></main></div><button type="button" class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="M5 12l7 -7l7 7"></path></svg></button><script>

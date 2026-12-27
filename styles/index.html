@@ -2,9 +2,53 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <script>
+    (() => {
+      const key = 'cozy-styles.language';
+      const robot = /bot|spider|crawl|slurp|bingpreview|facebookexternalhit|lighthouse|preview|scraper/i.test(navigator.userAgent);
+      if (location.protocol !== 'file:' && !robot && document.documentElement.lang === 'en') {
+        try {
+          const saved = localStorage.getItem(key);
+          const preferred = navigator.languages.find(tag => /^(en|es)(-|$)/i.test(tag));
+          if ((saved ?? preferred?.slice(0, 2).toLowerCase()) === 'es') {
+            location.replace('/cozy-styles/es/styles/' + location.search + location.hash);
+          }
+        } catch { /* Keep both links usable without storage. */ }
+      }
+      document.addEventListener('click', event => {
+        const link = event.target.closest('.site-language a');
+        if (!link) return;
+        link.search = location.search;
+        link.hash = location.hash;
+        try { localStorage.setItem(key, link.hreflang); } catch { /* Follow the link. */ }
+      });
+    })();
+  </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Cozy Styles</title>
-    <meta name="description" content="Browse the style packs for Cozy Studio." />
+    <title>Cozy Styles — Style packs</title>
+  <meta name="description" content="Browse the style packs for Cozy Studio.">
+  <link rel="canonical" href="https://gvastethecreator.github.io/cozy-styles/styles/">
+  <link rel="alternate" hreflang="en" href="https://gvastethecreator.github.io/cozy-styles/styles/">
+  <link rel="alternate" hreflang="es" href="https://gvastethecreator.github.io/cozy-styles/es/styles/">
+  <link rel="alternate" hreflang="x-default" href="https://gvastethecreator.github.io/cozy-styles/styles/">
+  <meta property="og:title" content="Cozy Styles — Style packs">
+  <meta property="og:description" content="Browse the style packs for Cozy Studio.">
+  <meta property="og:image" content="https://gvastethecreator.github.io/cozy-styles/assets/og.jpg">
+  <meta property="og:image:alt" content="Cozy Styles. A fan of six sample cards shows a tower, lemons, mushrooms, a glider, koi and a seashell.">
+  <meta property="og:url" content="https://gvastethecreator.github.io/cozy-styles/styles/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cozy Styles">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_AR">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cozy Styles — Style packs">
+  <meta name="twitter:description" content="Browse the style packs for Cozy Studio.">
+  <meta name="twitter:image" content="https://gvastethecreator.github.io/cozy-styles/assets/og.jpg">
+  <meta name="twitter:image:alt" content="Cozy Styles. A fan of six sample cards shows a tower, lemons, mushrooms, a glider, koi and a seashell.">
+
     <style>
       :root {
         color-scheme: dark;
@@ -94,11 +138,19 @@
         .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
       }
     </style>
-  </head>
+  <style>
+    .site-language { display: inline-flex; align-items: center; flex: none; gap: 0; color: inherit; font: 500 11px/1 system-ui, sans-serif; letter-spacing: .04em; }
+    .site-language a[hreflang] { display: grid; place-items: center; min-width: 30px; min-height: 36px; padding: 0; color: inherit; font: inherit; opacity: .68; text-decoration: none; }
+    .site-language a[aria-current], .site-language a:hover, .site-language a:focus-visible { opacity: 1; }
+    .site-language a:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+    .site-tools { flex-shrink: 0; }
+    @media (max-width: 580px) { .site-header .site-tools { gap: 2px; } .site-language a[hreflang] { min-width: 26px; } }
+  </style><style>header input { min-width: 0; } @media(max-width: 560px) { header { gap: 8px; flex-wrap: wrap; } header input { order: 3; width: 100%; } }</style></head>
   <body>
     <header>
       <a class="brand" href="../">Cozy <span>Styles</span></a>
       <input id="search" type="search" placeholder="Search styles" aria-label="Search styles" />
+    <span role="navigation" class="site-language" aria-label="Language"><a href="/cozy-styles/styles/" lang="en" hreflang="en" aria-current="page">EN</a><a href="/cozy-styles/es/styles/" lang="es" hreflang="es">ES</a></span>
     </header>
     <main id="view" aria-live="polite"></main>
     <script>
